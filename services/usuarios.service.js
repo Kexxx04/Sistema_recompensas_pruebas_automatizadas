@@ -5,6 +5,18 @@ async function crearUsuario(request, data) {
   });
 }
 
+async function registrarUsuario(request, data) {
+  return await request.post('/api/v1/usuarios/registro', {
+    data
+  });
+}
+
+async function iniciarSesion(request, data) {
+  return await request.post('/api/v1/usuarios/login', {
+    data
+  });
+}
+
 async function listarUsuarios(request) {
   return await request.get('/api/v1/usuarios');
 }
@@ -25,6 +37,8 @@ async function cambiarEstadoUsuario(request, id, estado) {
 
 module.exports = {
   crearUsuario,
+  registrarUsuario,
+  iniciarSesion,
   listarUsuarios,
   obtenerUsuarioPorId,
   obtenerSaldoUsuario,

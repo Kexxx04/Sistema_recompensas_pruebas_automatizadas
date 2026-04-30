@@ -15,5 +15,19 @@
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.59.1"
-  }
+  },
+  "dependencies": {
+    "playwright": "^1.59.1"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kexxx04/Sistema_recompensas_pruebas_automatizadas.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Kexxx04/Sistema_recompensas_pruebas_automatizadas/issues"
+  },
+  "homepage": "https://github.com/Kexxx04/Sistema_recompensas_pruebas_automatizadas#readme"
 }
